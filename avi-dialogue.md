@@ -5,4 +5,15 @@ https://docs.google.com/document/d/1BiZWt_yQY77rr6oOoGPku9rhYq12oR1U7Cz_hAJLbbE/
 
 ***
 
+* ### [[animal products dialogue]]
+* ### [[artifacts dialogue]]
+* ### [[artisan dialogue]]
+* ### [[artisan dialogue]]
 * ### [[forage dialogue]]
+* ### [[fruit dialogue]]
+* ### [[minerals dialogue]]
+* ### [[monster loot dialogue]]
+* ### [[resource dialogue]]
+* ### [[trash dialogue]]
+* ### [[vegetable dialogue]]
+* ### [[sve dialogue]]
