@@ -1,15 +1,38 @@
 ### eggs
-large egg (O)174(white) (O)182(brown), egg (O)176(white) (O)180(brown), duck egg (O)442 <br>
-{{i18n:avi_gift_egg_shy}}: <br>
-{{i18n:avi_gift_egg_known}}: <br>
-{{i18n:avi_gift_egg_close}}: <br>
+large egg (O)174(white) (O)182(brown), egg (O)176(white) (O)180(brown), duck egg (O)442 <br><br>
+`{{i18n:avi_gift_egg_{{heart.Shy}}.{{First}}}}` : "A bodid, from a fowl...$b#... fascinating, is it not? Something so delicate, yet so brazen... yearning for a full life...$2#$e#... I am sorry... for what I must do with your egg...$2"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Shy}}.{{Random.1}}}}` : "Another bodid... thank you...$1#$b#Bodids themselves symbolise life, healing, and birth... few other ingredients are as continent as them for healing.$1"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Shy}}.{{Random.2}}}}` : "If nothing else... boiling a fowl egg for longer periods of time will further make it nourishing for consumption...#$b#Me...? I would rather use it for more worthwhile things..."
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Shy}}.{{Random.3}}}}` : "To bedaub yourself in the cerebrum arietus of the bodid is said to be soothing, as it is  an water reservoir for the centrum ovi, the yolk.#$b#... if you burn yourself... you may wish to treat it with egg whites...$6"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Known}}.{{First}}}}`: "A bodid, from a fowl...$b#Fascinating, is it not? On many occurrences have mere observers commented on its fragility but durability... but it is only the aurancum to which they are referring to...$6#$b#Very few people ever consider the potential life that will never blossom wholly...$2#$e#... I am sorry for what I must do with your gift of life... it will not be in vain...$2"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Known}}.{{Random.1}}}}` : "Eggs, they represent life, healing, and birth...$0#$b#This has made them highly potent ingredients for beneficial brews by many an alchemist.$1"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Known}}.{{Random.2}}}}` : "If you wish... you may choose to keep some for your own consumption...$1#$b#Preparing an egg over a prolonged period of time will make it more nourishing...$0#$b#You would surely benefit more from it than myself, given how productive you are... am I right?$1"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Known}}.{{Random.3}}}}` : "If you wish... you may choose to keep some for your own consumption...$1#$b#Preparing an egg over a prolonged period of time will make it more nourishing...$0#$b#You would surely benefit more from it than myself, given how productive you are... am I right?$1"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Close}}.{{First}}}}` : "A bodid, an egg, from a fowl...$b#What others portray the egg as... it is seemingly near-sighted, is it not? Durable, yet fragile, describes its aurancum, but does that not also describe its life at the moment, trapped within this vessel?$8#$b#Thank you for this life you have given me. I shall not squander it!$14"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Close}}.{{Random.1}}}}` : "Another fowl egg? Thank you...$1#$b#Many cures have been brewed with eggs by exposing it to diseases, to which it will respond in attempts to purify itself.$13#$e#To think that something seemingly insignificant like eggs can be so courageous, life will always find a way forward, will it not?$1"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Close}}.{{Random.2}}}}` : "Are you aware that, the cerebrum arietus, the whites of an egg, are hydrophobic, yet they serve as the water reservoir for the yolk?$8#$b#Seemingly contradictory, is it not? It is said you can apply it topically to soothe burns. Perhaps I may brew a protective cream against the sun, for myself.$1"
+<br>
 
 ***
 ### cow milk
-milk (O)184, large milk(O)186 <br>
-{{i18n:avi_gift_cowmilk_shy}}: <br>
-{{i18n:avi_gift_cowmilk_known}}: <br>
-{{i18n:avi_gift_cowmilk_close}}: <br>
+milk (O)184, large milk(O)186 
+<br>
+{{i18n:avi_gift_cowmilk_shy}}: 
+<br>
+{{i18n:avi_gift_cowmilk_known}}:
+ <br>
+{{i18n:avi_gift_cowmilk_close}}: 
+<br>
 
 ***
 ### ostrich egg (O)289
