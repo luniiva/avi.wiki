@@ -26,6 +26,28 @@ because the innate $1 dialogue command within the game will create and set the l
 <br>
 
 ***
+portraits showing emotions are as follows:<br>
+_note: [to stay consistent with stardew's usual portrait scheme, the first 6 portraits follow the same emotions as the vanilla characters.](https://stardewvalleywiki.com/Modding:Dialogue#Portrait_commands)_ <br>
+* $0: neutral
+* $1: happy
+* $2: sad
+* $3: unique ; smug ; cat face :3, with eyes slightly more closed
+* $4: blush
+* $5: anger <br>
+(vanilla portraits stop there) <br>
+* $6: eyes closed and neutral
+* $7: scared ; the usual anime-scared where the eyes are shaded
+* $8: thinking ; neutral, thumb and index finger on chin with head tilted
+* $9: starry-eyed ; very happy
+* $10: eyes closed and happy ; a mix of $1 and $6
+* $11: very smug ; $3, but with her fingers slightly covering her mouth as well
+* $12: embarrassed ; like $4, but more
+* $13: thinking with eyes closed ; a mix of $6 and $8
+* $14: tears while smiling ; a mix of $1 and $2
+* $15: nauseous ; a mix of $6 and $7
+* $16: tears while sad ; $2, but with tears
+
+***
 
 * ### [[animal products dialogue]]
 * ### [[artifacts dialogue]]
