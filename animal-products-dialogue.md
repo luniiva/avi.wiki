@@ -6,7 +6,11 @@ large egg (O)174(white) (O)182(brown), egg (O)176(white) (O)180(brown), duck egg
 <br><br>
 `{{i18n:avi_gift_egg_{{heart.Shy}}.{{Random.2}}}}` : "If nothing else... boiling a fowl egg for longer periods of time will further make it nourishing for consumption...#$b#Me...? I would rather use it for more worthwhile things..."
 <br><br>
-`{{i18n:avi_gift_egg_{{heart.Shy}}.{{Random.3}}}}` : "To bedaub yourself in the cerebrum arietus of the bodid is said to be soothing, as it is  an water reservoir for the centrum ovi, the yolk.#$b#... if you burn yourself... you may wish to treat it with egg whites...$6"
+`{{i18n:avi_gift_egg_{{heart.Shy}}.{{Random.3}}}}` : "The whites of an egg... it is said to be soothing if you were to apply it topically...#$b#... if you burn yourself... you may wish to treat it with egg whites...$6"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Shy}}.{{Random.4}}}}` : "The eggshell... it is specially composed to protect the life it holds... letting in moisture, while keeping it from disease and damage...$1#$b#... Farmers, they use eggshells to protect their produce, while also nurturing the soil... perhaps you may consider it for that use, instead of wasting it...$0"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Shy}}.{{Random.5}}}}` : "Cooking...?$8#$b#Unfortunately... I am neither well-versed in gastronomy, nor am I experienced in the culinary arts...$6#$e#... I actually do recall a recipe, however, wherein you prepare the centrum ovi with saffron and rosaceae, it benefits eyesight...$1"
 <br><br>
 `{{i18n:avi_gift_egg_{{heart.Known}}.{{First}}}}`: "A bodid, from a fowl...$b#Fascinating, is it not? On many occurrences have mere observers commented on its fragility but durability... but it is only the aurancum to which they are referring to...$6#$b#Very few people ever consider the potential life that will never blossom wholly...$2#$e#... I am sorry for what I must do with your gift of life... it will not be in vain...$2"
 <br><br>
@@ -14,15 +18,23 @@ large egg (O)174(white) (O)182(brown), egg (O)176(white) (O)180(brown), duck egg
 <br><br>
 `{{i18n:avi_gift_egg_{{heart.Known}}.{{Random.2}}}}` : "If you wish... you may choose to keep some for your own consumption...$1#$b#Preparing an egg over a prolonged period of time will make it more nourishing...$0#$b#You would surely benefit more from it than myself, given how productive you are... am I right?$1"
 <br><br>
-`{{i18n:avi_gift_egg_{{heart.Known}}.{{Random.3}}}}` : "If you wish... you may choose to keep some for your own consumption...$1#$b#Preparing an egg over a prolonged period of time will make it more nourishing...$0#$b#You would surely benefit more from it than myself, given how productive you are... am I right?$1"
+`{{i18n:avi_gift_egg_{{heart.Known}}.{{Random.3}}}}` : "To bedaub yourself in egg whites is said to be soothing, as it is an water reservoir for the yolk...#$b#... I am not certain on its effects on sun-related skin damage, considering you work tirelessly on a farm...$8#$b#You would not mind testing it out for me eventually, perhaps...?$1"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Known}}.{{Random.4}}}}` : "You can crush eggshells, and use it to fertilise your farm, if you are not aware...$8#$b#... They are composed of unrefined quicklime, which will help with any acid in your soil...$1"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Known}}.{{Random.5}}}}` : "Eggs in cooking...?#$b#... I am unfortunately not well-versed in cooking beyond basic meals...#$b#... a recipe with eggs that I do know, is to prepare it with saffron and rosaceae, it benefits eyesight, which helps me in the field...$1#$e#... I will admit that I am not a gourmand of any sort... but if you really would not mind bringing me a meal at some point in the future...$3"
 <br><br>
 `{{i18n:avi_gift_egg_{{heart.Close}}.{{First}}}}` : "A bodid, an egg, from a fowl...$b#What others portray the egg as... it is seemingly near-sighted, is it not? Durable, yet fragile, describes its aurancum, but does that not also describe its life at the moment, trapped within this vessel?$8#$b#Thank you for this life you have given me. I shall not squander it!$14"
 <br><br>
 `{{i18n:avi_gift_egg_{{heart.Close}}.{{Random.1}}}}` : "Another fowl egg? Thank you...$1#$b#Many cures have been brewed with eggs by exposing it to diseases, to which it will respond in attempts to purify itself.$13#$e#To think that something seemingly insignificant like eggs can be so courageous, life will always find a way forward, will it not?$1"
 <br><br>
 `{{i18n:avi_gift_egg_{{heart.Close}}.{{Random.2}}}}` : "Are you aware that, the cerebrum arietus, the whites of an egg, are hydrophobic, yet they serve as the water reservoir for the yolk?$8#$b#Seemingly contradictory, is it not? It is said you can apply it topically to soothe burns. Perhaps I may brew a protective cream against the sun, for myself.$1"
-<br>
-
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Close}}.{{Random.3}}}}` : "Others have said that it is soothing to apply egg whites onto oneself, if you were not aware.$1#$b#It helps with burns or infections, though I am not aware of its effect on sun-related skin damage...$8#$e#I do not recommend that you purposely damage your skin by working in the field all day... but if you ever do get burned by the sun, you may as well find out for me.$1"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Close}}.{{Random.4}}}}` : "Though they may not seem of much use, crushed eggshells are in fact beneficial for your soil to nurture your produce!$1#$b#They additionally aid in protecting against common farm pests, like snails, as well.$1#$e#...I have other uses for them as ingredients for brews, personally.$10"
+<br><br>
+`{{i18n:avi_gift_egg_{{heart.Close}}.{{Random.5}}}}` : "Eggs as ingredients in cooking?$8#$b#I know not many recipes due to my inexperience in the culinary arts, but surely you would not mind preparing a warm meal, for me?$3"
 ***
 ### cow milk
 milk (O)184, large milk(O)186 
