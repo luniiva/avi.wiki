@@ -38,14 +38,37 @@ large egg (O)174(white) (O)182(brown), egg (O)176(white) (O)180(brown), duck egg
 ***
 ### cow milk
 milk (O)184, large milk(O)186 
-<br>
-{{i18n:avi_gift_cowmilk_shy}}: 
-<br>
-{{i18n:avi_gift_cowmilk_known}}:
- <br>
-{{i18n:avi_gift_cowmilk_close}}: 
-<br>
-
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Shy}}.{{First}}}}` : "Fresh gala from cattle...$1#$b#... it was the alchemists of the past who discovered the benefits of milk for a youthful appearance... but only first after hearing the many woes from individuals discontent with their physical appearance...$6"
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Shy}}.{{Random.1}}}}` : "Gala from cattle... milk, as they call it, symbolises many virtues related to care and purity...#$b#Certainly, for some individuals, they may associate those traits superficially to their physical appearance...$0#$b#... to others, it is a proponent to life.$1"
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Shy}}.{{Random.2}}}}` : "... you are not bringing me more cattle's gala so I may synthesize you a cream for your skin...?$13#$b#Perhaps an exception can be made for you... you are frequently out in the sun tending to your produce, are you not...?$1"
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Shy}}.{{Random.3}}}}` : "Numerous have been the alchemists who have only produced skincare...$2#$b#.. while it is indeed profitable, why only provide a solution for a superficial problem...?$2#$b#Why only scratch alchemy on a superficial level...?$13"
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Shy}}.{{Random.4}}}}` : "Are you aware that others have bathed in tubs of gala...?$8#$b#... given the acidity of gala, it helps cleanse the skin of any impurities... something that may also be accomplished through other brews...$13#$b# ...and in less wasteful amounts...$6"
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Known}}.{{First}}}}` : "Many times have individuals in the past pestered alchemists for a brew to maintain a youthful appearance... alchemists eventually discovered the skin benefits of gala from a cattle, for use in topical creams.$8#$e#It was at least profitable, and alchemists who cared more for the further benefits of their studies would find the funding particularly helpful.$1"
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Known}}.{{Random.1}}}}` : "If you are not aware, milk is often associated with care and purity.$1#$b#While numerous individuals only relate that to the benefits of the skin, it is nearly certain they forget that the same symbolisms can be applied to nourishing younger people..."
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Known}}.{{Random.2}}}}` : "I do not have many uses for milk outside of cosmetic mixtures.#$b#... I can at the very least, offer you that mixture to replenish your skin, seeing that you are outside, tending to your crops everyday.$1"
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Known}}.{{Random.3}}}}` : "As much as one may be tempted to sell creams synthesized from milk, alchemists merely do so out of necessity...#$b#...to further accelerate their progress in pursuing knowledge."
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Known}}.{{Random.4}}}}` : "Are you aware that others have bathed in tubs full of milk?#$b#Milk is slightly acidic, which does help in exfoliating the skin to rid of it impurities...#$b#Wasteful and barbaric, is it not? Especially given new alchemical exfoliants can also accomplish the same effect.$2"
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Close}}.{{First}}}}` : "In the past, numerous individuals frequently requested mixtures to maintain a youthful appearance from alchemists.$8#$b#These alchemists eventually discovered that milk from a cattle would have beneficial properties for the skin, which satisfied those individuals, while also giving them more access to fund their own studies.$1"
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Close}}.{{Random.1}}}}` : "Milk is a symbol of purity and care, first associated with its nourishment for younger individuals.$1#$b#Unfortunately, as some of these individuals grow older, they may associate milk being a symbol of purity and care and apply it to their physical appearance, often forgetting what it was that helped made them grow.$2"
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Close}}.{{Random.2}}}}` : "I know that you have been working hard on your farm everyday in the sun... the least I could do is to treat your skin from the potential damage you have endured.$1#$b#You may wish to stay inside after applying it, as exfoliants do make your skin more vulnerable to the sun. I would also say that you have done enough work to deserve a break, anyhow.$10"
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Close}}.{{Random.3}}}}` : "Many alchemists become much too engrossed in the profits they produce with their cosmetic mixtures... I always wonder if they are truly fulfilled...$8#$b#What about yourself? Will the money you make ever be more important than the reason you came here?$1"
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Close}}.{{Random.4}}}}` : "People have bathed in milk before... it is quite wasteful, is it not?$2#$b#The irony is when gala becomes kayl, soured milk, its acidity increases. Does allocating excessive amounts of time for one's appearance not sour their experience of life for them?$8"
+<br><br>
 ***
 ### ostrich egg (O)289
 {{i18n:avi_gift_ostrichegg_shy}}: <br>
