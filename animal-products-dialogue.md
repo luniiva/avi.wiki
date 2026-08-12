@@ -71,14 +71,119 @@ milk (O)184, large milk(O)186
 <br><br>
 ***
 ### ostrich egg (O)289
-{{i18n:avi_gift_ostrichegg_shy}}: <br>
-{{i18n:avi_gift_ostrichegg_known}}: <br>
-{{i18n:avi_gift_ostrichegg_close}}: <br>
+note: a lot of the ostrich egg lines will share some of the same lines with the regular eggs. it explains why there are less lines for it :> <br><br>
+`{{i18n:avi_gift_ostrichegg_{{heart.Shy}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_ostrichegg_{{heart.Shy}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_ostrichegg_{{heart.Known}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_ostrichegg_{{heart.Known}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_ostrichegg_{{heart.Close}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_ostrichegg_{{heart.Close}}.{{Random.1}}}}` : 
+<br><br>
 
 ***
-### goat milk
-goat milk (O)436, large goat milk (O)438
-{{i18n:avi_gift_goatmilk_shy}}: <br>
-{{i18n:avi_gift_goatmilk_known}}: <br>
-{{i18n:avi_gift_goatmilkclose}}: <br>
 
+### goat milk
+goat milk (O)436, large goat milk (O)438<br>
+note: a lot of the goat milk lines will share some of the same lines with cow milk. it explains why there are less lines for it :> <br><br>
+`{{i18n:avi_gift_goatmilk_{{heart.Shy}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_goatmilk_{{heart.Shy}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_goatmilk_{{heart.Known}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_goatmilk_{{heart.Known}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_goatmilk_{{heart.Close}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_goatmilk_{{heart.Close}}.{{Random.1}}}}` : 
+<br><br>
+
+***
+
+### wool (O)440
+<br>
+
+`{{i18n:avi_gift_wool_{{heart.Shy}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_wool_{{heart.Shy}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_wool_{{heart.Known}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_wool_{{heart.Known}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_wool_{{heart.Close}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_wool_{{heart.Close}}.{{Random.1}}}}` : 
+<br><br>
+
+***
+
+### duck feather (O)444
+<br>
+
+`{{i18n:avi_gift_duckfeather_{{heart.Shy}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_duckfeather_{{heart.Shy}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_duckfeather_{{heart.Known}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_duckfeather_{{heart.Known}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_duckfeather_{{heart.Close}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_duckfeather_{{heart.Close}}.{{Random.1}}}}` : 
+<br><br>
+
+***
+### rabbit’s foot (O)446
+<br>
+
+`{{i18n:avi_gift_rabbitfoot_{{heart.Shy}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_rabbitfoot_{{heart.Shy}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_rabbitfoot_{{heart.Known}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_rabbitfoot_{{heart.Known}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_rabbitfoot_{{heart.Close}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_rabbitfoot_{{heart.Close}}.{{Random.1}}}}` : 
+<br><br>
+
+**if the rabbit floof mod is installed:**
+<br>
+`{{i18n:avi_gift_rabbitfloof_{{heart.Shy}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_rabbitfloof_{{heart.Shy}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_rabbitfloof_{{heart.Known}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_rabbitfloof_{{heart.Known}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_rabbitfloof_{{heart.Close}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_rabbitfloof_{{heart.Close}}.{{Random.1}}}}` : 
+<br><br>
+
+***
+### golden egg (O)928
+<br>
+
+`{{i18n:avi_gift_goldegg_{{heart.Shy}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_goldegg_{{heart.Shy}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_goldegg_{{heart.Known}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_goldegg_{{heart.Known}}.{{Random.1}}}}` : 
+<br><br>
+`{{i18n:avi_gift_goldegg_{{heart.Close}}.{{First}}}}` : 
+<br><br>
+`{{i18n:avi_gift_goldegg_{{heart.Close}}.{{Random.1}}}}` : 
+<br><br>
