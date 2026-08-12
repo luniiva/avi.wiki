@@ -72,15 +72,19 @@ milk (O)184, large milk(O)186
 ***
 ### ostrich egg (O)289
 note: a lot of the ostrich egg lines will share some of the same lines with the regular eggs. it explains why there are less lines for it :> <br><br>
-`{{i18n:avi_gift_ostrichegg_{{heart.Shy}}.{{First}}}}` : 
+`{{i18n:avi_gift_ostrichegg_{{heart.Shy}}.{{First}}}}` : "This bodid is particularly sizeable... could it be...?$8#$b#... I see, so this is really a bodid from an ostrich... I had only seen it in books...$1#$e#... thank you... I will see to myself if it is any different than the bodid of a fowl.$1"
 <br><br>
-`{{i18n:avi_gift_ostrichegg_{{heart.Shy}}.{{Random.1}}}}` : 
+`{{i18n:avi_gift_ostrichegg_{{heart.Shy}}.{{Random.1}}}}` : "... another big egg...? Thank you...$1#$b#It is unfortunate that I was unable to discover any significant differences between the bodid of an ostrich and the bodid of a fowl...$2#$e#... I hope you did not mind either, but it was simply too much for brewing, so I consumed some of it... I did not wish to waste any...$4"
 <br><br>
-`{{i18n:avi_gift_ostrichegg_{{heart.Known}}.{{First}}}}` : 
+`{{i18n:avi_gift_ostrichegg_{{heart.Shy}}.{{Random.2}}}}` : "On average, just one bodid of an ostrich compares to at least eighteen, or up to two dozens bodids from fowl...$6#$e#... I, myself, do not have much purpose for this amount of bodids, outside of synthesizing a mass amount of a mixture..."
 <br><br>
-`{{i18n:avi_gift_ostrichegg_{{heart.Known}}.{{Random.1}}}}` : 
+`{{i18n:avi_gift_ostrichegg_{{heart.Known}}.{{First}}}}` : "That is quite the egg you have... is it all right for me to really have it...?$1#$b#Is this really an egg from an ostrich...? I have never laid my eyes upon one, until now...$1#$e#I wonder if there exists any major differences from an egg from a fowl...$8"
 <br><br>
-`{{i18n:avi_gift_ostrichegg_{{heart.Close}}.{{First}}}}` : 
+`{{i18n:avi_gift_ostrichegg_{{heart.Known}}.{{Random.1}}}}` : "... another ostrich egg? I was nearly unable to entirely make use of the previous one...$4#$e#... I had to consume some of the egg, since it was too much... thank you for the meal...$1"
+<br><br>
+`{{i18n:avi_gift_ostrichegg_{{heart.Known}}.{{Random.2}}}}` : "Though there are not many alchemical differences between ostrich and fowl eggs, the ostrich egg is still equal to, or greater than eighteen fowl eggs.$1#$b#I am able to synthesize large amounts of mixtures with it, though to whom would they benefit...?$8"
+<br><br>
+`{{i18n:avi_gift_ostrichegg_{{heart.Close}}.{{First}}}}` : "Oh my, what a large egg!$9#$b#I had only seen it in books... but this is my first time seeing one in front of mine own eyes.$1#$e#Its immediate similarity to a fowl egg could prove useful in creating large amounts of mixtures, but I wonder if there is anything else that is special about it...$8"
 <br><br>
 `{{i18n:avi_gift_ostrichegg_{{heart.Close}}.{{Random.1}}}}` : 
 <br><br>
