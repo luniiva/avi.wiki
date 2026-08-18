@@ -49,6 +49,8 @@ milk (O)184, large milk(O)186
 <br><br>
 `{{i18n:avi_gift_cowmilk_{{heart.Shy}}.{{Random.4}}}}` : "Are you aware that others have bathed in tubs of gala...?$8#$b#... given the acidity of gala, it helps cleanse the skin of any impurities... something that may also be accomplished through other brews...$13#$b# ...and in less wasteful amounts...$6"
 <br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Shy}}.{{Random.5}}}}` : "Milk... an ingredient integral for the philosopher's stone.$1#$b#Its virtues are more than just a cosmetic... beyond its superficial uses, with its symbolism, it is just one of the thousands of ingredients needed for the stone.$1"
+<br><br>
 `{{i18n:avi_gift_cowmilk_{{heart.Known}}.{{First}}}}` : "Many times have individuals in the past pestered alchemists for a brew to maintain a youthful appearance... alchemists eventually discovered the skin benefits of gala from a cattle, for use in topical creams.$8#$e#It was at least profitable, and alchemists who cared more for the further benefits of their studies would find the funding particularly helpful.$1"
 <br><br>
 `{{i18n:avi_gift_cowmilk_{{heart.Known}}.{{Random.1}}}}` : "If you are not aware, milk is often associated with care and purity.$1#$b#While numerous individuals only relate that to the benefits of the skin, it is nearly certain they forget that the same symbolisms can be applied to nourishing younger people..."
@@ -59,6 +61,8 @@ milk (O)184, large milk(O)186
 <br><br>
 `{{i18n:avi_gift_cowmilk_{{heart.Known}}.{{Random.4}}}}` : "Are you aware that others have bathed in tubs full of milk?#$b#Milk is slightly acidic, which does help in exfoliating the skin to rid of it impurities...#$b#Wasteful and barbaric, is it not? Especially given new alchemical exfoliants can also accomplish the same effect.$2"
 <br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Known}}.{{Random.5}}}}` : "It is said that milk is an integral ingredient for the philosopher's stone.$1#$b#Its properties and symbols are characteristic of the benevolence of the philosopher's stone itself, yet it is only one of the numerous ingredients needed for it...$8"
+<br><br>
 `{{i18n:avi_gift_cowmilk_{{heart.Close}}.{{First}}}}` : "In the past, numerous individuals frequently requested mixtures to maintain a youthful appearance from alchemists.$8#$b#These alchemists eventually discovered that milk from a cattle would have beneficial properties for the skin, which satisfied those individuals, while also giving them more access to fund their own studies.$1"
 <br><br>
 `{{i18n:avi_gift_cowmilk_{{heart.Close}}.{{Random.1}}}}` : "Milk is a symbol of purity and care, first associated with its nourishment for younger individuals.$1#$b#Unfortunately, as some of these individuals grow older, they may associate milk being a symbol of purity and care and apply it to their physical appearance, often forgetting what it was that helped made them grow.$2"
@@ -68,6 +72,8 @@ milk (O)184, large milk(O)186
 `{{i18n:avi_gift_cowmilk_{{heart.Close}}.{{Random.3}}}}` : "Many alchemists become much too engrossed in the profits they produce with their cosmetic mixtures... I always wonder if they are truly fulfilled...$8#$b#What about yourself? Will the money you make ever be more important than the reason you came here?$1"
 <br><br>
 `{{i18n:avi_gift_cowmilk_{{heart.Close}}.{{Random.4}}}}` : "People have bathed in milk before... it is quite wasteful, is it not?$2#$b#The irony is when gala becomes kayl, soured milk, its acidity increases. Does allocating excessive amounts of time for one's appearance not sour their experience of life for them?$8"
+<br><br>
+`{{i18n:avi_gift_cowmilk_{{heart.Close}}.{{Random.5}}}}` : "It is said that milk is integral for the philosopher's stone as both an ingredient and a reagent.$1#$b#It warms... cooks... nurtures... all of which are virtues that the philosopher's stone possesses.$1"
 <br><br>
 ***
 ### ostrich egg (O)289
@@ -86,15 +92,43 @@ note: a lot of the ostrich egg lines will share some of the same lines with the 
 <br><br>
 `{{i18n:avi_gift_ostrichegg_{{heart.Close}}.{{First}}}}` : "Oh my, what a large egg!$9#$b#I had only seen it in books... but this is my first time seeing one in front of mine own eyes.$1#$e#Its immediate similarity to a fowl egg could prove useful in creating large amounts of mixtures, but I wonder if there is anything else that is special about it...$8"
 <br><br>
-`{{i18n:avi_gift_ostrichegg_{{heart.Close}}.{{Random.1}}}}` : 
+`{{i18n:avi_gift_ostrichegg_{{heart.Close}}.{{Random.1}}}}` : "Another ostrich egg, for me...? I suppose I was getting a bit hungry.$1#$e#... what is the matter? It is not as if I am wasting any of it in the end.#3"
 <br><br>
+`{{i18n:avi_gift_ostrichegg_{{heart.Close}}.{{Random.2}}}}` : "I have read that an egg of this size is comparable to two dozens of eggs from fowls.$1#$b#The yield of mixture I can synthesize from this would be excessive, though nonetheless beneficial.$1#$e#It would just depend if the quantities of the other ingredients would be sufficient...$15"
+<br><br>
+***
 
+### void egg (O)305<br>
+`{{i18n:avi_gift_voidegg_{{heart.Shy}}.{{First}}}}` : "... what has befallen unto this bodid? ... It appears to be birthed from witchcraft...$7#$b#... I do not wish to harm others with alchemy... but such ingredients may still have some use despite its harmful properties...$6"
+<br><br>
+`{{i18n:avi_gift_voidegg_{{heart.Shy}}.{{Random.1}}}}` : "... This bodid again... it is perplexing...#$b#... Its malicious properties are undeniable, yet... casting it into fire appears to purify it in some fashion...$8"
+<br><br>
+`{{i18n:avi_gift_voidegg_{{heart.Shy}}.{{Random.2}}}}` : "What is it that you call this dark vessel again?$8#$b#... void... egg? A contradictory name, given its emanating warmth..."
+<br><br>
+`{{i18n:avi_gift_voidegg_{{heart.Shy}}.{{Random.3}}}}` : "I am an alchemist, not a witch... many times have others conflated the two...$2"
+<br><br>
+`{{i18n:avi_gift_voidegg_{{heart.Known}}.{{First}}}}` : "This... is an egg...? What foul magicks have befallen unto it?$7#$b#... such tainted properties signifies witchcraft.$15#$e#Barring harmful mixtures, I am sure that this... egg, may still prove useful in some aspects.$13"
+<br><br>
+`{{i18n:avi_gift_voidegg_{{heart.Known}}.{{Random.1}}}}` : "This egg, again...$13#$b#Its malicious properties are unmistakable in its raw form, yet it is purified when exposed to heat...$8#$e#I am not a cook, but perhaps you can find out if cooking with it will yield the same results..."
+<br><br>
+`{{i18n:avi_gift_voidegg_{{heart.Known}}.{{Random.2}}}}` : "A void... egg...? An ironic name, given its properties as a whole.$8#$e#... No, I have not consumed it, but I can only imagine its namesake is not without a purpose.$10"
+<br><br>
+`{{i18n:avi_gift_voidegg_{{heart.Known}}.{{Random.3}}}}` : "I am certain this volatile ingredient would serve more purposes in witchcraft, of which I am not knowledgeable on...$8#$e#Though the two bodies of study interact with each other, I would rather not involve myself with such tainted magicks.$15"
+<br><br>
+`{{i18n:avi_gift_voidegg_{{heart.Close}}.{{First}}}}` : "This... is an egg...?$7#$b#... I sense some malicious energies radiating from it... are you all right? You did not put yourself in any danger acquiring this, did you?$15#$e#I suppose I shall take your word on this egg being harmless... surely, it must still have other uses...$8"
+<br><br>
+`{{i18n:avi_gift_voidegg_{{heart.Close}}.{{Random.1}}}}` : "Though this egg is undeniably malevolent, it was cleansed of its harmful properties when I used it in a mixture.$8#$b#It was no different than a normal egg from a fowl in the end.$0"
+<br><br>
+`{{i18n:avi_gift_voidegg_{{heart.Close}}.{{Random.2}}}}` : "You wish for me to taste it raw...?$7#$b#I do not believe it takes a wiseman to tell me that its name is derived from something.$0#$e#If you wish, you may taste it raw. I am certain I have an antidote somewhere if you were to fall ill from consuming it.$11#$b#... not that you would actually do such a foolish thing, would you...?#10"
+<br><br>
+`{{i18n:avi_gift_voidegg_{{heart.Close}}.{{Random.3}}}}` : "An ingredient like this would be more beneficial to witches, I feel.$8#$b#They are not entirely malicious - the witches I have encountered are more mischievous, but I would rather not involve myself with their tainted magicks.$8"
+<br><br>
 ***
 
 ### goat milk
 goat milk (O)436, large goat milk (O)438<br>
 note: a lot of the goat milk lines will share some of the same lines with cow milk. it explains why there are less lines for it :> <br><br>
-`{{i18n:avi_gift_goatmilk_{{heart.Shy}}.{{First}}}}` : 
+`{{i18n:avi_gift_goatmilk_{{heart.Shy}}.{{First}}}}` : ""
 <br><br>
 `{{i18n:avi_gift_goatmilk_{{heart.Shy}}.{{Random.1}}}}` : 
 <br><br>
