@@ -146,9 +146,13 @@ note: a lot of the goat milk lines will share some of the same lines with cow mi
 ### wool (O)440
 <br>
 
-`{{i18n:avi_gift_wool_{{heart.Shy}}.{{First}}}}` : 
+`{{i18n:avi_gift_wool_{{heart.Shy}}.{{First}}}}` : "Wool... while a seemingly mundane ingredient on the surface, possesses potent cordial properties...#$b#... I will be sure to use it for tinctura... thank you...$1"
 <br><br>
-`{{i18n:avi_gift_wool_{{heart.Shy}}.{{Random.1}}}}` : 
+`{{i18n:avi_gift_wool_{{heart.Shy}}.{{Random.1}}}}` : "The medicinal properties of wool... it was used for treatment of physical wounds due to its absorbent properties...#$b#... cleaning wounds with wool soaked in liquor will further aid with recovery...$1"
+<br><br>
+`{{i18n:avi_gift_wool_{{heart.Shy}}.{{Random.2}}}}` : "Consuming burnt wool is said to cleanse the body of sickness...#$b#... further casted into a fornax, the cinerus vera of burnt wool is said to cure ailments of the eyes...#$e#... worry not... I would never burn ingredients for no reason...$1"
+<br><br>
+`{{i18n:avi_gift_wool_{{heart.Shy}}.{{Random.3}}}}` : "... have your sheep been getting enough sunlight...?$8#$b#... it is said that the cordial properties of wool is more potent from joyful animals who frequently spend time in the sun...$1"
 <br><br>
 `{{i18n:avi_gift_wool_{{heart.Known}}.{{First}}}}` : 
 <br><br>
