@@ -121,16 +121,18 @@ note: a lot of the ostrich egg lines will share some of the same lines with the 
 <br><br>
 `{{i18n:avi_gift_voidegg_{{heart.Close}}.{{Random.2}}}}` : "You wish for me to taste it raw...?$7#$b#I do not believe it takes a wiseman to tell me that its name is derived from something.$0#$e#If you wish, you may taste it raw. I am certain I have an antidote somewhere if you were to fall ill from consuming it.$11#$b#... not that you would actually do such a foolish thing, would you...?#10"
 <br><br>
-`{{i18n:avi_gift_voidegg_{{heart.Close}}.{{Random.3}}}}` : "An ingredient like this would be more beneficial to witches, I feel.$8#$b#They are not entirely malicious - the witches I have encountered are more mischievous, but I would rather not involve myself with their tainted magicks.$8"
+`{{i18n:avi_gift_voidegg_{{heart.Close}}.{{Random.3}}}}` : "An ingredient like this would be more beneficial to witches, I feel.$8#$b#They are not entirely malicious - the witches I have encountered are more mischievous instead, but I would rather not involve myself with their tainted magicks.$8"
 <br><br>
 ***
 
 ### goat milk
 goat milk (O)436, large goat milk (O)438<br>
 note: a lot of the goat milk lines will share some of the same lines with cow milk. it explains why there are less lines for it :> <br><br>
-`{{i18n:avi_gift_goatmilk_{{heart.Shy}}.{{First}}}}` : ""
+`{{i18n:avi_gift_goatmilk_{{heart.Shy}}.{{First}}}}` : "Gala from a goat... its contents are more potent when compared to that of a cattle...#$b#... though its applications in alchemy remain the same..."
 <br><br>
-`{{i18n:avi_gift_goatmilk_{{heart.Shy}}.{{Random.1}}}}` : 
+`{{i18n:avi_gift_goatmilk_{{heart.Shy}}.{{Random.1}}}}` : "Goats... due to them adapting and thriving in onerous environments, they must make more of the scarce resources...#$b#... as such, their gala becomes better-suited to nurture their kin..."
+<br><br>
+`{{i18n:avi_gift_goatmilk_{{heart.Shy}}.{{Random.2}}}}` : "Because of the higher potency of this gala compared to cattle... I am able to synthesize a creams of a greater quality for the skin...#$b#... seeing as how you are working in the sun tirelessly, you would surely benefit more...?"
 <br><br>
 `{{i18n:avi_gift_goatmilk_{{heart.Known}}.{{First}}}}` : 
 <br><br>
