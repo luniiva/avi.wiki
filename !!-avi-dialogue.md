@@ -13,14 +13,14 @@ gifting dialogue is organized in the following (example):<br>
 additional relationship suffixes are appended at the end of the dialogue key. they are the following:<br>
 * `{{heart.Shy}}` : defined at 0-3 hearts.
 * `{{heart.Known}}` : defined at 4-7 hearts.
-* `{{heart.Close}}` defined at 8-10 hearts.
-for random lines, it is further appended at the end with:<br>
-* {{random.1}}
-for first time dialogue, it is further appended at the end, but will not have the randomization (because that's a lot of work for very little effect :>):<br>
+* `{{heart.Close}}` defined at 8-10 hearts.<p>
+for random lines, it is further appended at the end with: 
+* `{{random.1}}`<br>
+for first time dialogue, it is further appended at the end, but will not have the randomization (because creating a ton of different lines for dialogue that will only be seen once is pointless ;p):<br>
 * `.{{First}}`
 <br>
 the following below is an example of giving an egg to avi, for the first time, while you are at 4-7 hearts:<br>
-`{{i18n:avi_gift_egg_{{heart.Known}}.{{First}}}}`
+* `{{i18n:avi_gift_egg_{{heart.Known}}.{{First}}}}`
 <br>
 because the innate $1 dialogue command within the game will create and set the letter id as seen within the .json, `.{{First}}` is functionally removed from any further dialogue keys (since the letter id will have been seen), replaced with `{{random.x}}`. this means that the next dialogue key may be shown as `{{i18n:avi_gift_egg_{{heart.Known}}.{{random.1}}}}`
 <br>
