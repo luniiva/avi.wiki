@@ -132,15 +132,19 @@ note: a lot of the goat milk lines will share some of the same lines with cow mi
 <br><br>
 `{{i18n:avi_gift_goatmilk_{{heart.Shy}}.{{Random.1}}}}` : "Goats... due to them adapting and thriving in onerous environments, they must make more of the scarce resources...#$b#... as such, their gala becomes better-suited to nurture their kin..."
 <br><br>
-`{{i18n:avi_gift_goatmilk_{{heart.Shy}}.{{Random.2}}}}` : "Because of the higher potency of this gala compared to cattle... I am able to synthesize a creams of a greater quality for the skin...#$b#... seeing as how you are working in the sun tirelessly, you would surely benefit more...?"
+`{{i18n:avi_gift_goatmilk_{{heart.Shy}}.{{Random.2}}}}` : "Because of the higher potency of this gala compared to cattle... I am able to synthesize creams of a greater quality for the skin...#$b#... seeing as how you are working in the sun tirelessly, you would surely benefit more...?"
 <br><br>
-`{{i18n:avi_gift_goatmilk_{{heart.Known}}.{{First}}}}` : 
+`{{i18n:avi_gift_goatmilk_{{heart.Known}}.{{First}}}}` : "If you were not aware, gala from goats are typically more potent when compared to gala of a cattle.#$b#... in spite of its potency, its alchemical properties are no less different..."
 <br><br>
-`{{i18n:avi_gift_goatmilk_{{heart.Known}}.{{Random.1}}}}` : 
+`{{i18n:avi_gift_goatmilk_{{heart.Known}}.{{Random.1}}}}` : "Goats, because they live in more destitute environments, must make the most out of grazing the little forage that exists...#$b#In order for them to better nurture their young, their gala is more concentrated in nutrients."
 <br><br>
-`{{i18n:avi_gift_goatmilk_{{heart.Close}}.{{First}}}}` : 
+`{{i18n:avi_gift_goatmilk_{{heart.Known}}.{{Random.2}}}}` : "... given the potency of the gala of goats, I am able to synthesize creams of a greater quality to help replenish your skin.#$b#... seeing as how you are working in the sun tirelessly, perhaps you would benefit more than anyone else..."
 <br><br>
-`{{i18n:avi_gift_goatmilk_{{heart.Close}}.{{Random.1}}}}` : 
+`{{i18n:avi_gift_goatmilk_{{heart.Close}}.{{First}}}}` : "Milk, from a goat...$1#$b#It is known that goat milk is more potent compared to milk from cattle, though not many persons are not informed on why that fact is.$6#$b#Despite its greater potency, it is no different compared to milk of a cattle, alchemically speaking.$13"
+<br><br>
+`{{i18n:avi_gift_goatmilk_{{heart.Close}}.{{Random.1}}}}` : "Goats that live in higher altitudes need to make the most out of the very little grazing they are able to do.#$b#As such, their milk is greater in nutrients to raise their kin.$1"
+<br><br>
+`{{i18n:avi_gift_goatmilk_{{heart.Close}}.{{Random.2}}}}` : "Working tirelessly on a farm in the sweltering sun must be horrible for your skin... I am able to, at the very least, synthesize a cream of extraordinary quality for you with this.$10#$e#You may wish to stay inside after applying it, however... but I would say you deserve a break, anyhow.$1"
 <br><br>
 
 ***
