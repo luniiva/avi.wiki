@@ -160,9 +160,13 @@ note: a lot of the goat milk lines will share some of the same lines with cow mi
 <br><br>
 `{{i18n:avi_gift_wool_{{heart.Shy}}.{{Random.3}}}}` : "... it is said that the cordial properties of wool is more potent from joyful animals who frequently spend time in the sun...$1#$b#... surely, your animals have been getting enough sunlight...?$1"
 <br><br>
-`{{i18n:avi_gift_wool_{{heart.Known}}.{{First}}}}` : 
+`{{i18n:avi_gift_wool_{{heart.Known}}.{{First}}}}` : "... while wool may appear mundane, it in actuality possesses potent cordial properties for many healthful tintura.$1#$b#In all forms does it retain its medicinal properties - burnt, dissolved, or just raw...$4"
 <br><br>
-`{{i18n:avi_gift_wool_{{heart.Known}}.{{Random.1}}}}` : 
+`{{i18n:avi_gift_wool_{{heart.Known}}.{{Random.1}}}}` : "The cordial properties of wool...?#$b#Its absorbent properties allows it to clean physical injuries, whether if it was blood, or soaked in liquor.$1#$e#You have hopefully already acquired that knowledge, before?"
+<br><br>
+`{{i18n:avi_gift_wool_{{heart.Known}}.{{Random.2}}}}` : "... In addition to its superficial uses, consuming wool, burnt in an unfired ceramic jar then lustfully mixed in pure water, is said to cleanse the body of illness.#$b#... the ashes, after being casted into a fornax, can cure ailments of the eyes.#$e#... worry not... I would never dispose of your ingredients for no reason...$1"
+<br><br>
+`{{i18n:avi_gift_wool_{{heart.Known}}.{{Random.3}}}}` : "It is said the cordial properties of wool becomes more potent if shorn from joyful animals that frequently spend time in the sun...#$b#... surely, your animals have been getting enough sunlight?$1"
 <br><br>
 `{{i18n:avi_gift_wool_{{heart.Close}}.{{First}}}}` : 
 <br><br>
